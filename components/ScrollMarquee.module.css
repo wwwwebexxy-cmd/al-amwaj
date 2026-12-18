@@ -1,7 +1,7 @@
-.bar { overflow: hidden; padding: 1.15rem 0; background: var(--primary); color: white; }
+.bar { overflow: hidden; padding: 1.15rem 0; background: linear-gradient(90deg, #5b1a75 0%, #a7186e 50%, #007d74 100%); color: white; }
 .track { display: flex; width: max-content; gap: 0; animation: marquee 36s linear infinite; font-size: .87rem; font-weight: 900; letter-spacing: .2em; white-space: nowrap; }
 .group, .item { display: inline-flex; align-items: center; }
 .group { flex: none; padding-right: 2rem; }
 .item { gap: 2rem; padding-right: 2rem; }
-.item svg { flex: none; width: 15px; height: 15px; }
+.item svg { flex: none; width: 15px; height: 15px; color: #ffd36d; }
 @keyframes marquee { to { transform: translateX(-50%); } }

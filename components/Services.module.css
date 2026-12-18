@@ -1,14 +1,14 @@
-.section { padding: clamp(5rem, 8vw, 8rem) 0; background: #141212; }
+.section { padding: clamp(5rem, 8vw, 8rem) 0; background: var(--background); }
 .heading { display: flex; justify-content: space-between; align-items: end; gap: 3rem; margin-bottom: 3rem; }
 .heading > p { max-width: 390px; margin-bottom: .35rem; }
 .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.2rem; }
-.card { min-width: 0; background: #211d1d; border: 1px solid #383030; overflow: hidden; }
+.card { min-width: 0; background: #2a1b34; border: 1px solid #493653; overflow: hidden; }
 .image { position: relative; aspect-ratio: 1.4; overflow: hidden; }
 .image img { object-fit: cover; transition: transform .5s ease; }
 .card:hover .image img { transform: scale(1.04); }
 .cardContent { padding: 1.5rem 1.5rem 1.8rem; }
-.number { color: #ff5661; font-size: .67rem; font-weight: 900; letter-spacing: .16em; }
+.number { color: #7bd9e8; font-size: .67rem; font-weight: 900; letter-spacing: .16em; }
 .card h3 { margin: .6rem 0; font-size: 1.35rem; letter-spacing: -.035em; }
-.card p { margin: 0; color: #c8c0bc; font-size: .92rem; line-height: 1.6; }
+.card p { margin: 0; color: #d5c9dc; font-size: .92rem; line-height: 1.6; }
 @media (max-width: 1000px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 650px) { .heading { display: block; } .grid { grid-template-columns: 1fr; } .image { aspect-ratio: 1.5; } }

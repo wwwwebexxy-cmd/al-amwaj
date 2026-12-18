@@ -23,7 +23,7 @@ export default function Navbar() {
     <header className={styles.header}>
       <nav className={styles.navbar} aria-label="Main navigation">
         <Link href="/" className={styles.logo} onClick={() => setIsOpen(false)} aria-label="Al Amwaj Carpentry home">
-          <Image src="/images/al-amwaj-logo.png" alt="Al Amwaj Carpentry" width={340} height={110} priority />
+          <Image src="/images/amwaj-logo.png" alt="Amwaj logo" width={800} height={800} priority />
         </Link>
         <button className={styles.mobileToggle} type="button" onClick={() => setIsOpen(!isOpen)} aria-label={isOpen ? "Close menu" : "Open menu"} aria-expanded={isOpen} aria-controls="primary-menu">
           {isOpen ? <FiX aria-hidden="true" /> : <FiMenu aria-hidden="true" />}

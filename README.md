@@ -1,6 +1,6 @@
 # Al Amwaj Carpentry
 
-Next.js 16 site for Al Amwaj Carpentry. The home page presents custom carpentry, interior fit-outs, event décor, florals and display work. The moving work carousel includes all 37 supplied service images. Screenshots and third-party examples are labelled as inspiration; the supplied logo is used separately in the site branding. Generated visuals are concepts and are not presented as completed projects. The hero cycles through three generated images automatically. The Why Choose Us section sits on the home page above Contact.
+Next.js 16 site for Al Amwaj Carpentry. The home page presents custom carpentry, interior fit-outs, event décor, florals and display work. The moving work carousel includes all 37 supplied service images. Screenshots and third-party examples are labelled as inspiration. Generated visuals are concepts and are not presented as completed projects. The hero cycles through three generated images automatically. The Why Choose Us section sits on the home page above Contact. The interface uses the supplied Amwaj logo's violet, pink, teal, cyan and gold palette.
 
 ## Run locally
 
@@ -17,7 +17,10 @@ The floating WhatsApp icon and contact card open `https://wa.me/971507408766` fo
 
 ## Image assets
 
-- `public/images/al-amwaj-logo.png`: transparent version of the supplied logo.
+- `public/images/amwaj-logo.png`: recreated transparent circular Amwaj logo used in the navbar and footer.
+- `public/images/amwaj-mark.png`: transparent calligraphic mark without the wordmark.
+- `app/icon.png` and `app/apple-icon.png`: browser and home-screen icons made from the mark.
+- `public/images/al-amwaj-logo.png`: earlier logo retained as an unused source asset.
 - `public/images/hero-*.webp`: three generated hero concept photos.
 - `public/images/about-*.webp`: two generated About concept photos.
 - `public/images/service-*.webp`: six generated service concept photos.
@@ -35,4 +38,4 @@ The generated assets were made with the built-in image generation tool using the
 
 The three hero prompts cover an elegant wedding stage, bespoke walnut interior, and floral event installation. The two About prompts cover hands crafting a curved display counter and hands styling ivory and red flowers.
 
-The transparent logo prompt asked to remove only the white background while preserving the supplied red and black artwork and lettering.
+The updated logo and icon were recreated with the built-in image generation tool from the supplied low-resolution circular logo. The prompt preserved the thin grey ring, colourful calligraphic mark, and exact Arabic "أمواج" and English "Amwaj" wordmark while making the background transparent. The favicon prompt isolated the same colourful mark without the ring or text.

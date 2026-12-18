@@ -8,7 +8,7 @@ export default function Footer() {
     <footer className={styles.footer}>
       <div className={`container ${styles.layout}`}>
         <div className={styles.brand}>
-          <Link href="/" aria-label="Al Amwaj Carpentry home"><Image src="/images/al-amwaj-logo.png" alt="Al Amwaj Carpentry" width={340} height={110} /></Link>
+          <Link href="/" aria-label="Al Amwaj Carpentry home"><Image src="/images/amwaj-logo.png" alt="Amwaj logo" width={800} height={800} /></Link>
           <p>Custom carpentry, interiors, event décor and florals, thoughtfully made for spaces and celebrations.</p>
         </div>
         <div className={styles.links}><h2>Explore</h2><Link href="/#about">About</Link><Link href="/#services">Services</Link><Link href="/#work">Our Work</Link><Link href="/#why-choose-us">Why Choose Us</Link></div>

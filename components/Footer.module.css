@@ -1,10 +1,10 @@
-.footer { background: #f5f1ec; color: var(--ink); padding-top: 4rem; border-top: 1px solid #dfd5ce; }
+.footer { background: var(--surface-light); color: var(--ink); padding-top: 4rem; border-top: 1px solid #e7deea; }
 .layout { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 4rem; padding-bottom: 3.5rem; }
-.brand img { width: min(100%, 280px); height: auto; }
-.brand p { max-width: 340px; color: #625b57; line-height: 1.6; font-size: .9rem; }
+.brand img { width: min(100%, 170px); height: auto; }
+.brand p { max-width: 340px; color: #64576b; line-height: 1.6; font-size: .9rem; }
 .links { display: flex; flex-direction: column; align-items: flex-start; gap: .8rem; }
 .links h2 { margin: 0 0 .4rem; font-size: .85rem; text-transform: uppercase; letter-spacing: .14em; }
-.links a { display: inline-flex; align-items: center; gap: .25rem; color: #5c5551; font-size: .9rem; }
+.links a { display: inline-flex; align-items: center; gap: .25rem; color: #64576b; font-size: .9rem; }
 .links a:hover { color: var(--primary); }
-.bottom { border-top: 1px solid #ded5cf; padding: 1.3rem 0; color: #706965; font-size: .76rem; }
+.bottom { border-top: 1px solid #e7deea; padding: 1.3rem 0; color: #72647a; font-size: .76rem; }
 @media (max-width: 700px) { .layout { grid-template-columns: 1fr 1fr; gap: 2rem; } .brand { grid-column: 1 / -1; } }

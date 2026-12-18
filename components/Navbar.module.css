@@ -1,9 +1,9 @@
-.header { position: sticky; top: 0; z-index: 100; background: rgba(248,245,240,.97); border-bottom: 1px solid #e5ded8; backdrop-filter: blur(16px); }
-.navbar { width: min(100% - 3rem, 1340px); min-height: 82px; margin: auto; display: flex; align-items: center; justify-content: space-between; gap: 2rem; }
-.logo { flex: none; display: block; width: clamp(180px, 21vw, 245px); }
+.header { position: sticky; top: 0; z-index: 100; background: rgba(250,248,252,.97); border-bottom: 1px solid #e7deea; backdrop-filter: blur(16px); }
+.navbar { width: min(100% - 3rem, 1340px); min-height: 108px; margin: auto; display: flex; align-items: center; justify-content: space-between; gap: 2rem; }
+.logo { flex: none; display: block; width: clamp(84px, 8vw, 104px); }
 .logo img { display: block; width: 100%; height: auto; }
 .navLinks { display: flex; align-items: center; gap: clamp(.8rem, 1.7vw, 1.7rem); }
-.navLink { color: #34302e; font-size: .77rem; font-weight: 800; text-transform: uppercase; letter-spacing: .055em; white-space: nowrap; transition: color .2s; }
+.navLink { color: #3b2b42; font-size: .77rem; font-weight: 800; text-transform: uppercase; letter-spacing: .055em; white-space: nowrap; transition: color .2s; }
 .navLink:hover, .active { color: var(--primary); }
 .quoteLink { display: inline-flex; align-items: center; gap: .7rem; padding: .85rem 1.1rem; background: var(--primary); color: white; font-size: .76rem; font-weight: 800; text-transform: uppercase; white-space: nowrap; }
 .quoteLink:hover { background: var(--primary-dark); }
@@ -11,4 +11,4 @@
 .mobileToggle svg { display: block; width: 28px; height: 28px; }
 .quoteLink svg { flex: none; width: 16px; height: 16px; }
 @media (max-width: 1080px) { .navbar { width: min(100% - 2rem, 1340px); } .navLinks { gap: .7rem; } .navLink { font-size: .69rem; } .quoteLink { padding: .75rem; font-size: .7rem; } }
-@media (max-width: 820px) { .navbar { min-height: 72px; } .mobileToggle { display: block; } .navLinks { display: none; position: absolute; top: 100%; left: 0; right: 0; padding: 1.3rem 1rem 1.6rem; background: #f8f5f0; border-bottom: 1px solid #ded6cf; box-shadow: 0 12px 20px #0002; flex-direction: column; align-items: stretch; gap: 0; } .open { display: flex; } .navLink { padding: .85rem .4rem; font-size: .85rem; } .quoteLink { margin-top: .5rem; justify-content: space-between; } }
+@media (max-width: 820px) { .navbar { min-height: 78px; } .logo { width: 72px; } .mobileToggle { display: block; } .navLinks { display: none; position: absolute; top: 100%; left: 0; right: 0; padding: 1.3rem 1rem 1.6rem; background: #faf8fc; border-bottom: 1px solid #e7deea; box-shadow: 0 12px 20px #0002; flex-direction: column; align-items: stretch; gap: 0; } .open { display: flex; } .navLink { padding: .85rem .4rem; font-size: .85rem; } .quoteLink { margin-top: .5rem; justify-content: space-between; } }

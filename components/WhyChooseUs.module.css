@@ -1,14 +1,14 @@
-.section { background: #171313; color: var(--foreground); }
-.bar { padding: 1.35rem 1rem; background: var(--primary); text-align: center; color: white; font-size: .78rem; font-weight: 900; letter-spacing: .13em; text-transform: uppercase; }
-.bar svg { display: inline-block; width: 14px; height: 14px; margin: 0 clamp(.4rem, 2vw, 1.3rem); vertical-align: -.12em; }
+.section { background: var(--background); color: var(--foreground); }
+.bar { padding: 1.35rem 1rem; background: var(--accent-teal); text-align: center; color: white; font-size: .78rem; font-weight: 900; letter-spacing: .13em; text-transform: uppercase; }
+.bar svg { display: inline-block; width: 14px; height: 14px; margin: 0 clamp(.4rem, 2vw, 1.3rem); color: #ffd36d; vertical-align: -.12em; }
 .content { padding-top: clamp(5rem, 8vw, 8rem); padding-bottom: clamp(5rem, 8vw, 8rem); }
 .heading { display: grid; grid-template-columns: 1fr .75fr; gap: clamp(2rem, 7vw, 7rem); align-items: end; }
-.heading h2 span { color: var(--primary); }
+.heading h2 span { color: #f47ec1; }
 .heading :global(.section-copy) { margin: 0 0 1.7rem; }
-.grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; margin-top: clamp(3rem, 6vw, 5rem); background: #4a3838; border: 1px solid #4a3838; }
-.grid article { min-height: 280px; padding: clamp(1.5rem, 2.5vw, 2.4rem); background: #211a1a; }
-.grid article > span { color: #ff5964; font-size: .72rem; font-weight: 900; letter-spacing: .14em; }
+.grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; margin-top: clamp(3rem, 6vw, 5rem); background: #543761; border: 1px solid #543761; }
+.grid article { min-height: 280px; padding: clamp(1.5rem, 2.5vw, 2.4rem); background: #2a1b34; }
+.grid article > span { color: #7bd9e8; font-size: .72rem; font-weight: 900; letter-spacing: .14em; }
 .grid h3 { margin: 2.2rem 0 .8rem; font-size: clamp(1.3rem, 2vw, 1.8rem); line-height: 1.12; letter-spacing: -.04em; }
-.grid p { margin: 0; color: #c9c0bc; line-height: 1.65; font-size: .94rem; }
+.grid p { margin: 0; color: #d5c9dc; line-height: 1.65; font-size: .94rem; }
 @media (max-width: 950px) { .grid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 650px) { .heading, .grid { grid-template-columns: 1fr; } .bar { font-size: .62rem; line-height: 2; } .grid article { min-height: 0; } .grid h3 { margin-top: 1.4rem; } }

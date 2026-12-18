@@ -1,13 +1,13 @@
-.section { padding: clamp(5rem, 8vw, 8rem) 0 clamp(4rem, 7vw, 7rem); background: #201b1b; overflow: hidden; }
+.section { padding: clamp(5rem, 8vw, 8rem) 0 clamp(4rem, 7vw, 7rem); background: #261830; overflow: hidden; }
 .heading { display: flex; justify-content: space-between; align-items: end; gap: 3rem; margin-bottom: 2.8rem; }
 .heading > p { max-width: 360px; margin-bottom: .3rem; }
 .slider { overflow: hidden; width: 100%; }
 .track { display: flex; width: max-content; gap: 1rem; animation: slide 160s linear infinite; }
-.card { flex: none; width: clamp(250px, 27vw, 350px); background: #f6f1ec; color: var(--ink); }
+.card { flex: none; width: clamp(250px, 27vw, 350px); background: var(--surface-light); color: var(--ink); }
 .image { position: relative; height: clamp(220px, 27vw, 340px); }
 .image img { object-fit: cover; }
 .caption { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; gap: .3rem; min-height: 80px; padding: .8rem 1.2rem; }
-.caption span { color: var(--primary); font-size: .65rem; font-weight: 900; text-transform: uppercase; white-space: nowrap; }
+.caption span { color: var(--accent-teal); font-size: .65rem; font-weight: 900; text-transform: uppercase; white-space: nowrap; }
 .caption h3 { margin: 0; font-size: 1rem; }
 @keyframes slide { to { transform: translateX(calc(-50% - .5rem)); } }
 @media (max-width: 650px) { .heading { display: block; } .card { width: 260px; } .image { height: 260px; } }
