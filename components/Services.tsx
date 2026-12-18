@@ -6,8 +6,8 @@ const services = [
   { title: "Interior Fit-Out", number: "02", image: "/images/service-interiors.webp", alt: "Concept image of a fitted boutique interior", description: "Purposeful interior elements, counters, feature walls and practical finishes." },
   { title: "Wedding & Event Décor", number: "03", image: "/images/service-events.webp", alt: "Concept image of an elegant wedding stage", description: "Arches, stages, backdrops and decorative settings made to frame a special day." },
   { title: "Bouquets & Florals", number: "04", image: "/images/service-florals.webp", alt: "Concept image of a red and ivory flower bouquet", description: "Hand-styled bouquets and floral accents for gifts, gatherings and celebrations." },
-  { title: "Signs & Display Pieces", number: "05", image: "/images/work-neon-sign.jpeg", alt: "Custom illuminated sign made in the workshop", description: "Eye-catching signage, acrylic features and display pieces with a distinctive finish." },
-  { title: "Custom Event Furniture", number: "06", image: "/images/work-yellow-cart.jpeg", alt: "Custom yellow event cart in the workshop", description: "Carts, plinths, tables and event furniture designed around your concept." },
+  { title: "Signs & Display Pieces", number: "05", image: "/images/service-signage.webp", alt: "Concept image of an illuminated bespoke display piece", description: "Eye-catching signage, acrylic features and display pieces with a distinctive finish." },
+  { title: "Custom Event Furniture", number: "06", image: "/images/service-event-furniture.webp", alt: "Concept image of custom event carts, tables and plinths", description: "Carts, plinths, tables and event furniture designed around your concept." },
 ];
 
 export default function Services() {

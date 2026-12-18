@@ -6,7 +6,9 @@
 .actions { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 2rem; }
 .serviceLine { display: flex; flex-wrap: wrap; gap: 1.2rem; margin-top: auto; padding-top: 3rem; color: #a99f9a; font-size: .68rem; font-weight: 800; text-transform: uppercase; letter-spacing: .08em; }
 .visual { position: relative; min-height: 620px; overflow: hidden; }
-.visual img { object-fit: cover; object-position: center; }
+.slide { position: absolute; inset: 0; opacity: 0; transform: scale(1.05); transition: opacity 1.2s ease, transform 5s ease; }
+.activeSlide { opacity: 1; transform: scale(1); }
+.slide img { object-fit: cover; object-position: center; }
 .visual::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, #15131344, transparent 35%), linear-gradient(0deg,#0007,transparent 35%); }
 .visualLabel { position: absolute; bottom: 2.5rem; right: 3rem; z-index: 1; display: flex; flex-direction: column; align-items: flex-end; text-align: right; font-size: .76rem; font-weight: 800; letter-spacing: .15em; text-transform: uppercase; line-height: 1.7; }
 @media (max-width: 900px) { .hero { display: flex; flex-direction: column-reverse; min-height: 0; } .visual { min-height: clamp(350px, 52vw, 540px); } .copy { padding: 3rem 2rem; } .serviceLine { margin-top: 1rem; } }

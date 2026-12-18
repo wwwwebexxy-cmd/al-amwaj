@@ -1,8 +1,26 @@
+"use client";
+
+import { useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import styles from "./Hero.module.css";
 
+const heroImages = [
+  "/images/hero-wedding.webp",
+  "/images/hero-interior.webp",
+  "/images/hero-florals.webp",
+];
+
 export default function Hero() {
+  const [activeImage, setActiveImage] = useState(0);
+
+  useEffect(() => {
+    const interval = window.setInterval(() => {
+      setActiveImage((current) => (current + 1) % heroImages.length);
+    }, 5000);
+    return () => window.clearInterval(interval);
+  }, []);
+
   return (
     <section id="home" className={styles.hero}>
       <div className={styles.copy}>
@@ -16,7 +34,11 @@ export default function Hero() {
         <div className={styles.serviceLine}><span>01 / Carpentry</span><span>02 / Event décor</span><span>03 / Florals</span></div>
       </div>
       <div className={styles.visual}>
-        <Image src="/images/service-events.webp" alt="Concept image of a bespoke wedding backdrop with arched panels and florals" fill priority sizes="(max-width: 900px) 100vw, 54vw" />
+        {heroImages.map((src, index) => (
+          <div className={`${styles.slide} ${activeImage === index ? styles.activeSlide : ""}`} key={src} aria-hidden="true">
+            <Image src={src} alt="" fill priority={index === 0} loading={index === 0 ? undefined : "eager"} sizes="(max-width: 900px) 100vw, 54vw" />
+          </div>
+        ))}
         <div className={styles.visualLabel}><span>Crafted for your space</span><span>Styled for your story</span></div>
       </div>
     </section>

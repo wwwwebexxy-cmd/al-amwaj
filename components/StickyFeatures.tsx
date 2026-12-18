@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import styles from "./StickyFeatures.module.css";
 
 type WorkItem = { title: string; image: string; alt: string; kind?: string };
@@ -59,7 +58,6 @@ export default function StickyFeatures() {
           </div>)}
         </div>
       </div>
-      <div className={styles.whyBar}><div className="container"><div><span className="eyebrow">Why choose us</span><p>One creative brief. Craft, design and decoration brought together.</p></div><Link href="/why-choose-us" className="button-outline">Discover our approach <span aria-hidden="true">↗</span></Link></div></div>
     </section>
   );
 }

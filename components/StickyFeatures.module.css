@@ -1,9 +1,8 @@
-.section { padding: clamp(5rem, 8vw, 8rem) 0 0; background: #201b1b; overflow: hidden; }
+.section { padding: clamp(5rem, 8vw, 8rem) 0 clamp(4rem, 7vw, 7rem); background: #201b1b; overflow: hidden; }
 .heading { display: flex; justify-content: space-between; align-items: end; gap: 3rem; margin-bottom: 2.8rem; }
 .heading > p { max-width: 360px; margin-bottom: .3rem; }
 .slider { overflow: hidden; width: 100%; }
 .track { display: flex; width: max-content; gap: 1rem; animation: slide 160s linear infinite; }
-.slider:hover .track, .slider:focus-within .track { animation-play-state: paused; }
 .card { flex: none; width: clamp(250px, 27vw, 350px); background: #f6f1ec; color: var(--ink); }
 .image { position: relative; height: clamp(220px, 27vw, 340px); }
 .image img { object-fit: cover; }
@@ -11,9 +10,4 @@
 .caption span { color: var(--primary); font-size: .65rem; font-weight: 900; text-transform: uppercase; white-space: nowrap; }
 .caption h3 { margin: 0; font-size: 1rem; }
 @keyframes slide { to { transform: translateX(calc(-50% - .5rem)); } }
-.whyBar { background: var(--primary); margin-top: clamp(4rem, 7vw, 7rem); padding: 2rem 0; }
-.whyBar > div { display: flex; align-items: center; justify-content: space-between; gap: 2rem; }
-.whyBar :global(.eyebrow) { color: #ffe2e4; }
-.whyBar p { margin: .4rem 0 0; font-size: clamp(1.15rem, 2.2vw, 1.7rem); font-weight: 800; }
-.whyBar a:hover { color: var(--primary); }
-@media (max-width: 650px) { .heading { display: block; } .card { width: 260px; } .image { height: 260px; } .whyBar > div { display: block; } .whyBar a { margin-top: 1.5rem; } }
+@media (max-width: 650px) { .heading { display: block; } .card { width: 260px; } .image { height: 260px; } }

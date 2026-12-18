@@ -10,7 +10,7 @@ const links = [
   { href: "/#home", label: "Home" },
   { href: "/#about", label: "About" },
   { href: "/#services", label: "Services" },
-  { href: "/why-choose-us", label: "Why Choose Us" },
+  { href: "/#why-choose-us", label: "Why Choose Us" },
   { href: "/#work", label: "Our Work" },
   { href: "/#contact", label: "Contact" },
 ];

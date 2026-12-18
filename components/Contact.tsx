@@ -1,4 +1,3 @@
-import Image from "next/image";
 import { FaMapMarkerAlt, FaWhatsapp } from "react-icons/fa";
 import styles from "./Contact.module.css";
 
@@ -14,10 +13,13 @@ export default function Contact() {
           <p className="section-copy">A custom piece, an interior detail or a celebration to remember — share the idea and let&apos;s shape the next step together.</p>
           <div className={styles.contactOptions}>
             <a href={mapsUrl} target="_blank" rel="noopener noreferrer"><FaMapMarkerAlt aria-hidden="true" /><span><strong>Find us on Google Maps</strong><small>Open the business location ↗</small></span></a>
-            <a href={mapsUrl} target="_blank" rel="noopener noreferrer"><FaWhatsapp aria-hidden="true" /><span><strong>WhatsApp contact</strong><small>Business number pending · View Maps listing ↗</small></span></a>
+            <a href="https://wa.me/971507408766" target="_blank" rel="noopener noreferrer"><FaWhatsapp aria-hidden="true" /><span><strong>WhatsApp us</strong><small>+971 50 740 8766 ↗</small></span></a>
           </div>
         </div>
-        <div className={styles.visual}><Image src="/images/work-floral-display.jpeg" alt="Floral styling for a special occasion" width={1200} height={1600} sizes="(max-width: 850px) 100vw, 45vw" loading="eager" /></div>
+        <div className={styles.map}>
+          <iframe title="Map search for Al Amwaj Carpentry in Dubai" src="https://maps.google.com/maps?q=Al%20Amwaj%20Carpentry%20Dubai&z=13&output=embed" loading="lazy" referrerPolicy="no-referrer-when-downgrade" allowFullScreen />
+          <a href={mapsUrl} target="_blank" rel="noopener noreferrer">Open exact location in Google Maps <span aria-hidden="true">↗</span></a>
+        </div>
       </div>
     </section>
   );

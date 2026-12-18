@@ -1,6 +1,6 @@
 # Al Amwaj Carpentry
 
-Next.js 16 site for Al Amwaj Carpentry. The home page presents custom carpentry, interior fit-outs, event décor, florals and display work. The moving carousel includes all 37 supplied service images. Screenshots and third-party examples are labelled as inspiration; the supplied logo is used separately in the site branding. The four generated service visuals are concepts and are not presented as completed projects.
+Next.js 16 site for Al Amwaj Carpentry. The home page presents custom carpentry, interior fit-outs, event décor, florals and display work. The moving work carousel includes all 37 supplied service images. Screenshots and third-party examples are labelled as inspiration; the supplied logo is used separately in the site branding. Generated visuals are concepts and are not presented as completed projects. The hero cycles through three generated images automatically. The Why Choose Us section sits on the home page above Contact.
 
 ## Run locally
 
@@ -11,14 +11,16 @@ npm run dev
 
 Run `npm run build` and `npm run lint` before publishing.
 
-## Contact link
+## Contact links and map
 
-The floating WhatsApp icon and contact card temporarily open the supplied [Google Maps listing](https://maps.app.goo.gl/dezXsNfH3xBf7ASF6?g_st=iw). Replace their URLs with the verified business `wa.me` link when the WhatsApp number is available.
+The floating WhatsApp icon and contact card open `https://wa.me/971507408766` for +971 50 740 8766. The Contact section embeds a Google Maps search for Al Amwaj Carpentry in Dubai and links to the supplied [Google Maps location](https://maps.app.goo.gl/dezXsNfH3xBf7ASF6?g_st=iw) for the exact pin. The short Maps link could not be resolved here into embeddable coordinates.
 
 ## Image assets
 
 - `public/images/al-amwaj-logo.png`: transparent version of the supplied logo.
-- `public/images/service-*.webp`: generated service concept photos.
+- `public/images/hero-*.webp`: three generated hero concept photos.
+- `public/images/about-*.webp`: two generated About concept photos.
+- `public/images/service-*.webp`: six generated service concept photos.
 - `public/images/work-*.jpeg`: supplied work photos.
 - `public/images/reference-*.jpeg`: supplied reference images; duplicate references reuse the same file in the carousel.
 
@@ -28,5 +30,9 @@ The generated assets were made with the built-in image generation tool using the
 2. **Events:** an elegant wedding backdrop with cream arched carpentry panels, ivory and red florals, warm indoor lighting, no people or text.
 3. **Florals:** a hand-tied ivory and red rose bouquet in a refined floral studio, dark stone worktable, soft light, no text or logo.
 4. **Interiors:** a contemporary boutique interior with a curved walnut reception counter, timber panelling, natural stone and warm lighting, no people or text.
+5. **Signage:** illuminated decorative acrylic and timber display in a refined workshop, warm white light and red accent, no text or logo.
+6. **Event furniture:** sculptural plinths, curved serving cart and tables in a styled venue, no text or people.
+
+The three hero prompts cover an elegant wedding stage, bespoke walnut interior, and floral event installation. The two About prompts cover hands crafting a curved display counter and hands styling ivory and red flowers.
 
 The transparent logo prompt asked to remove only the white background while preserving the supplied red and black artwork and lettering.
