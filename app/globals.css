@@ -27,5 +27,6 @@ img { display: block; }
 .button-primary:hover { background: var(--primary-dark); transform: translateY(-2px); }
 .button-outline { border: 1px solid currentColor; }
 .button-outline:hover { background: white; color: var(--ink); }
+.button-primary svg, .button-outline svg { flex: none; width: 16px; height: 16px; }
 @media (max-width: 600px) { .container { width: min(100% - 2rem, 1240px); } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation: none !important; scroll-behavior: auto !important; transition-duration: .01ms !important; } }

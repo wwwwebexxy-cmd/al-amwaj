@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { FiArrowUpRight, FiStar } from "react-icons/fi";
 import styles from "./WhyChooseUs.module.css";
 
 const reasons = [
@@ -11,11 +12,11 @@ const reasons = [
 export default function WhyChooseUs() {
   return (
     <section id="why-choose-us" className={styles.section}>
-      <div className={styles.bar}>Designed with intention <span aria-hidden="true">✦</span> Made with care <span aria-hidden="true">✦</span> Styled for your story</div>
+      <div className={styles.bar}>Designed with intention <FiStar aria-hidden="true" /> Made with care <FiStar aria-hidden="true" /> Styled for your story</div>
       <div className={`container ${styles.content}`}>
         <div className={styles.heading}>
           <div><p className="eyebrow">The Al Amwaj approach</p><h2 className="section-title">Why Choose <span>Us</span></h2></div>
-          <div><p className="section-copy">Thoughtful craft for the places you use and the moments you remember. We bring making and styling together, from the first idea to the final detail.</p><Link href="/#contact" className="button-outline">Start your project <span aria-hidden="true">↗</span></Link></div>
+          <div><p className="section-copy">Thoughtful craft for the places you use and the moments you remember. We bring making and styling together, from the first idea to the final detail.</p><Link href="/#contact" className="button-outline">Start your project <FiArrowUpRight aria-hidden="true" /></Link></div>
         </div>
         <div className={styles.grid}>
           {reasons.map((reason) => <article key={reason.number}><span>{reason.number}</span><h3>{reason.title}</h3><p>{reason.copy}</p></article>)}

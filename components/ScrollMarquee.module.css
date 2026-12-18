@@ -1,4 +1,7 @@
 .bar { overflow: hidden; padding: 1.15rem 0; background: var(--primary); color: white; }
 .track { display: flex; width: max-content; gap: 0; animation: marquee 36s linear infinite; font-size: .87rem; font-weight: 900; letter-spacing: .2em; white-space: nowrap; }
-.track span { padding-right: 2rem; }
+.group, .item { display: inline-flex; align-items: center; }
+.group { flex: none; padding-right: 2rem; }
+.item { gap: 2rem; padding-right: 2rem; }
+.item svg { flex: none; width: 15px; height: 15px; }
 @keyframes marquee { to { transform: translateX(-50%); } }

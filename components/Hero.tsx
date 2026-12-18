@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { FiArrowUpRight } from "react-icons/fi";
 import styles from "./Hero.module.css";
 
 const heroImages = [
@@ -28,7 +29,7 @@ export default function Hero() {
         <h1>Made to shape<br /><em>every moment.</em></h1>
         <p className={styles.lead}>Bespoke carpentry, beautiful interiors and thoughtful event décor — from the first idea to the final detail.</p>
         <div className={styles.actions}>
-          <Link href="/#services" className="button-primary">Explore services <span aria-hidden="true">↗</span></Link>
+          <Link href="/#services" className="button-primary">Explore services <FiArrowUpRight aria-hidden="true" /></Link>
           <Link href="/#work" className="button-outline">View our work</Link>
         </div>
         <div className={styles.serviceLine}><span>01 / Carpentry</span><span>02 / Event décor</span><span>03 / Florals</span></div>

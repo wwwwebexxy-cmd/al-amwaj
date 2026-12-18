@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import { FiArrowUp } from "react-icons/fi";
 import styles from "./ScrollToTop.module.css";
 
 export default function ScrollToTop() {
@@ -36,19 +37,7 @@ export default function ScrollToTop() {
       className={`${styles.scrollToTopBtn} ${isVisible ? styles.visible : ""}`}
       aria-label="Scroll to top"
     >
-      <svg
-        xmlns="http://www.w3.org/2000/svg"
-        fill="none"
-        viewBox="0 0 24 24"
-        stroke="currentColor"
-        className={styles.icon}
-      >
-        <path
-          strokeLinecap="round"
-          strokeLinejoin="round"
-          d="M4.5 15.75l7.5-7.5 7.5 7.5"
-        />
-      </svg>
+      <FiArrowUp aria-hidden="true" className={styles.icon} />
     </button>
   );
 }
