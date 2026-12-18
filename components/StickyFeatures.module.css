@@ -1,120 +1,19 @@
-.sectionContainer {
-  padding: 6rem 0;
-  background: var(--background);
-  overflow: hidden;
-}
-
-.splitLayout {
-  display: flex;
-  gap: 4rem;
-  align-items: center;
-  margin-bottom: 4rem;
-  padding: 0 2rem;
-}
-
-.textContent {
-  flex: 1;
-}
-
-.description {
-  font-size: 1.125rem;
-  color: var(--text-muted);
-  line-height: 1.6;
-  margin-top: 1rem;
-}
-
-.imageContent {
-  flex: 1;
-}
-
-.mainImage {
-  width: 100%;
-  height: 400px;
-  object-fit: cover;
-  border-radius: 1rem;
-  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
-}
-
-.sliderContainer {
-  width: 100%;
-  overflow-x: auto;
-  padding-bottom: 2rem;
-  scrollbar-width: none; /* Firefox */
-  -ms-overflow-style: none;
-}
-
-.sliderContainer::-webkit-scrollbar {
-  display: none;
-}
-
-.sliderTrack {
-  display: flex;
-  gap: 2rem;
-  width: max-content;
-  animation: slideMarquee 25s linear infinite;
-}
-
-.sliderTrack:hover {
-  animation-play-state: paused;
-}
-
-@keyframes slideMarquee {
-  0% { transform: translateX(0); }
-  100% { transform: translateX(calc(-50% - 1rem)); }
-}
-
-.slideCard {
-  width: 350px;
-  background: var(--card-bg);
-  border: 1px solid var(--card-border);
-  border-radius: 1rem;
-  overflow: hidden;
-  display: flex;
-  flex-direction: column;
-}
-
-.slideImage {
-  width: 100%;
-  height: 200px;
-  object-fit: cover;
-}
-
-.slideContent {
-  padding: 1.5rem;
-}
-
-.slideTitle {
-  font-size: 1.25rem;
-  font-weight: 700;
-  margin-bottom: 0.5rem;
-}
-
-.slideDesc {
-  color: var(--text-muted);
-  font-size: 0.875rem;
-  line-height: 1.5;
-}
-
-@media (max-width: 992px) {
-  .splitLayout {
-    flex-direction: column;
-  }
-}
-
-@media (max-width: 768px) {
-  .splitLayout {
-    padding: 0 1rem;
-  }
-  .slideCard {
-    width: 280px;
-  }
-}
-
-@media (max-width: 480px) {
-  .mainImage {
-    height: 250px;
-  }
-  .slideCard {
-    width: 240px;
-  }
-}
+.section { padding: clamp(5rem, 8vw, 8rem) 0 0; background: #201b1b; overflow: hidden; }
+.heading { display: flex; justify-content: space-between; align-items: end; gap: 3rem; margin-bottom: 2.8rem; }
+.heading > p { max-width: 360px; margin-bottom: .3rem; }
+.slider { overflow: hidden; width: 100%; }
+.track { display: flex; width: max-content; gap: 1rem; animation: slide 160s linear infinite; }
+.slider:hover .track, .slider:focus-within .track { animation-play-state: paused; }
+.card { flex: none; width: clamp(250px, 27vw, 350px); background: #f6f1ec; color: var(--ink); }
+.image { position: relative; height: clamp(220px, 27vw, 340px); }
+.image img { object-fit: cover; }
+.caption { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; gap: .3rem; min-height: 80px; padding: .8rem 1.2rem; }
+.caption span { color: var(--primary); font-size: .65rem; font-weight: 900; text-transform: uppercase; white-space: nowrap; }
+.caption h3 { margin: 0; font-size: 1rem; }
+@keyframes slide { to { transform: translateX(calc(-50% - .5rem)); } }
+.whyBar { background: var(--primary); margin-top: clamp(4rem, 7vw, 7rem); padding: 2rem 0; }
+.whyBar > div { display: flex; align-items: center; justify-content: space-between; gap: 2rem; }
+.whyBar :global(.eyebrow) { color: #ffe2e4; }
+.whyBar p { margin: .4rem 0 0; font-size: clamp(1.15rem, 2.2vw, 1.7rem); font-weight: 800; }
+.whyBar a:hover { color: var(--primary); }
+@media (max-width: 650px) { .heading { display: block; } .card { width: 260px; } .image { height: 260px; } .whyBar > div { display: block; } .whyBar a { margin-top: 1.5rem; } }

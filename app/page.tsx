@@ -7,18 +7,13 @@ import ScrollMarquee from "../components/ScrollMarquee";
 
 export default function Home() {
   return (
-    <main className="bg-zinc-950 text-white min-h-screen">
+    <main>
       <Hero />
-      <About />
-      
-      {/* Scroll Marquee Section */}
       <ScrollMarquee />
-      
+      <About />
       <Services />
-      
       <StickyFeatures />
       <Contact />
     </main>
   );
 }
-

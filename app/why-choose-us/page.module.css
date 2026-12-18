@@ -1,0 +1,26 @@
+.main { background: #151313; }
+.hero { padding: clamp(5rem, 11vw, 10rem) 0; background: #1a1515; }
+.kicker { margin: 0; color: #ff626c; font-size: .78rem; font-weight: 900; letter-spacing: .2em; text-transform: uppercase; }
+.hero h1 { margin: 1rem 0; font-size: clamp(4rem, 10vw, 9rem); line-height: .95; letter-spacing: -.075em; }
+.hero h1 em { color: var(--primary); font-style: normal; }
+.hero p:last-child { max-width: 600px; color: #d5cbc6; font-size: clamp(1.05rem, 1.6vw, 1.4rem); line-height: 1.6; }
+.bar { padding: 1.2rem 1rem; background: var(--primary); text-align: center; color: white; font-size: .82rem; font-weight: 900; letter-spacing: .13em; text-transform: uppercase; }
+.bar span { padding: 0 1.3rem; }
+.intro { padding: clamp(5rem, 8vw, 8rem) 0; background: var(--surface-light); color: var(--ink); }
+.introGrid { display: grid; grid-template-columns: 1fr .95fr; gap: clamp(3rem, 7vw, 7rem); align-items: center; }
+.introGrid :global(.section-copy) { margin-top: 2rem; color: #625c58; }
+.introImage { position: relative; height: 520px; }
+.introImage img { object-fit: cover; }
+.reasons { padding: clamp(5rem, 8vw, 8rem) 0; }
+.grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px; margin-top: 2rem; background: #4a3838; border: 1px solid #4a3838; }
+.grid article { padding: clamp(2rem, 4vw, 3rem); background: #1c1818; }
+.grid span { color: #ff5b66; font-size: .75rem; font-weight: 900; letter-spacing: .14em; }
+.grid h3 { margin: 1.8rem 0 .8rem; font-size: clamp(1.5rem, 2.6vw, 2.2rem); letter-spacing: -.04em; }
+.grid p { max-width: 420px; margin: 0; color: #c9c0bc; line-height: 1.7; }
+.visualBand { display: grid; grid-template-columns: 1fr 1fr; }
+.photo { position: relative; height: 440px; }
+.photo img { object-fit: cover; }
+.cta { padding: clamp(5rem, 8vw, 8rem) 0; text-align: center; }
+.cta h2 { margin: .8rem 0 2rem; font-size: clamp(2.8rem, 6vw, 5.5rem); letter-spacing: -.06em; }
+@media (max-width: 800px) { .introGrid { grid-template-columns: 1fr; } .introImage { height: 380px; } .photo { height: 300px; } }
+@media (max-width: 600px) { .grid, .visualBand { grid-template-columns: 1fr; } .bar { font-size: .66rem; line-height: 2; } .bar span { padding: 0 .4rem; } }

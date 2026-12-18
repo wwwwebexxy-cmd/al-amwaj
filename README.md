@@ -1,36 +1,32 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Al Amwaj Carpentry
 
-## Getting Started
+Next.js 16 site for Al Amwaj Carpentry. The home page presents custom carpentry, interior fit-outs, event décor, florals and display work. The moving carousel includes all 37 supplied service images. Screenshots and third-party examples are labelled as inspiration; the supplied logo is used separately in the site branding. The four generated service visuals are concepts and are not presented as completed projects.
 
-First, run the development server:
+## Run locally
 
 ```bash
+npm ci
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Run `npm run build` and `npm run lint` before publishing.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Contact link
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+The floating WhatsApp icon and contact card temporarily open the supplied [Google Maps listing](https://maps.app.goo.gl/dezXsNfH3xBf7ASF6?g_st=iw). Replace their URLs with the verified business `wa.me` link when the WhatsApp number is available.
 
-## Learn More
+## Image assets
 
-To learn more about Next.js, take a look at the following resources:
+- `public/images/al-amwaj-logo.png`: transparent version of the supplied logo.
+- `public/images/service-*.webp`: generated service concept photos.
+- `public/images/work-*.jpeg`: supplied work photos.
+- `public/images/reference-*.jpeg`: supplied reference images; duplicate references reuse the same file in the carousel.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+The generated assets were made with the built-in image generation tool using these prompts:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+1. **Carpentry:** a craftsperson finishing a custom curved wood display plinth in a refined workshop, warm oak and walnut, editorial architectural photography, no text or logo.
+2. **Events:** an elegant wedding backdrop with cream arched carpentry panels, ivory and red florals, warm indoor lighting, no people or text.
+3. **Florals:** a hand-tied ivory and red rose bouquet in a refined floral studio, dark stone worktable, soft light, no text or logo.
+4. **Interiors:** a contemporary boutique interior with a curved walnut reception counter, timber panelling, natural stone and warm lighting, no people or text.
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The transparent logo prompt asked to remove only the white background while preserving the supplied red and black artwork and lettering.

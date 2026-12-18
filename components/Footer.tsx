@@ -1,37 +1,19 @@
+import Image from "next/image";
+import Link from "next/link";
 import styles from "./Footer.module.css";
 
 export default function Footer() {
-  const currentYear = new Date().getFullYear();
-
   return (
     <footer className={styles.footer}>
-      <div className={`container ${styles.container}`}>
+      <div className={`container ${styles.layout}`}>
         <div className={styles.brand}>
-          <div className={styles.logo}>
-            <span className="text-gradient">Luxe</span>Interiors
-          </div>
-          <p className={styles.description}>
-            Elevating your living spaces with bespoke interior design and premium aesthetics.
-          </p>
+          <Link href="/" aria-label="Al Amwaj Carpentry home"><Image src="/images/al-amwaj-logo.png" alt="Al Amwaj Carpentry" width={340} height={110} /></Link>
+          <p>Custom carpentry, interiors, event décor and florals, thoughtfully made for spaces and celebrations.</p>
         </div>
-        
-        <div className={styles.linksGroup}>
-          <h4 className={styles.columnTitle}>Company</h4>
-          <a href="#about" className={styles.link}>About</a>
-          <a href="#services" className={styles.link}>Services</a>
-          <a href="#features" className={styles.link}>Portfolio</a>
-        </div>
-
-        <div className={styles.linksGroup}>
-          <h4 className={styles.columnTitle}>Legal</h4>
-          <a href="#" className={styles.link}>Privacy Policy</a>
-          <a href="#" className={styles.link}>Terms of Service</a>
-        </div>
+        <div className={styles.links}><h2>Explore</h2><Link href="/#about">About</Link><Link href="/#services">Services</Link><Link href="/#work">Our Work</Link><Link href="/why-choose-us">Why Choose Us</Link></div>
+        <div className={styles.links}><h2>Connect</h2><Link href="/#contact">Contact</Link><a href="https://maps.app.goo.gl/dezXsNfH3xBf7ASF6?g_st=iw" target="_blank" rel="noopener noreferrer">Google Maps ↗</a></div>
       </div>
-      
-      <div className={styles.bottomBar}>
-        <p>&copy; {currentYear} Luxe Interiors. All rights reserved.</p>
-      </div>
+      <div className={styles.bottom}><div className="container">© {new Date().getFullYear()} Al Amwaj Carpentry. Crafted with purpose.</div></div>
     </footer>
   );
 }
