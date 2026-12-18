@@ -2,7 +2,8 @@ import { FaMapMarkerAlt, FaWhatsapp } from "react-icons/fa";
 import { FiArrowUpRight } from "react-icons/fi";
 import styles from "./Contact.module.css";
 
-const mapsUrl = "https://maps.app.goo.gl/dezXsNfH3xBf7ASF6?g_st=iw";
+const mapsUrl = "https://www.google.com/maps?q=25.0803553,56.2951134";
+const mapEmbedUrl = "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3613.635063415576!2d56.295113400000005!3d25.080355299999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ef4ff0021ee134b%3A0x961313ea8ee3113a!2sAL%20AMWAJ%20CARPENTRY%20AND%20GIFTS!5e0!3m2!1sen!2sin!4v1797602690714!5m2!1sen!2sin";
 
 export default function Contact() {
   return (
@@ -18,7 +19,7 @@ export default function Contact() {
           </div>
         </div>
         <div className={styles.map}>
-          <iframe title="Map search for Al Amwaj Carpentry in Dubai" src="https://maps.google.com/maps?q=Al%20Amwaj%20Carpentry%20Dubai&z=13&output=embed" loading="lazy" referrerPolicy="no-referrer-when-downgrade" allowFullScreen />
+          <iframe title="AL AMWAJ CARPENTRY AND GIFTS location" src={mapEmbedUrl} loading="lazy" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen />
           <a href={mapsUrl} target="_blank" rel="noopener noreferrer">Open exact location in Google Maps <FiArrowUpRight aria-hidden="true" /></a>
         </div>
       </div>

@@ -13,7 +13,7 @@ Run `npm run build` and `npm run lint` before publishing.
 
 ## Contact links and map
 
-The floating WhatsApp icon and contact card open `https://wa.me/971507408766` for +971 50 740 8766. The Contact section embeds a Google Maps search for Al Amwaj Carpentry in Dubai and links to the supplied [Google Maps location](https://maps.app.goo.gl/dezXsNfH3xBf7ASF6?g_st=iw) for the exact pin. The short Maps link could not be resolved here into embeddable coordinates.
+The floating WhatsApp icon and contact card open `https://wa.me/971507408766` for +971 50 740 8766. The Contact section uses the exact Google Maps embed supplied for **AL AMWAJ CARPENTRY AND GIFTS** at `25.0803553, 56.2951134`. The Contact and footer map links open those same coordinates.
 
 ## Image assets
 
